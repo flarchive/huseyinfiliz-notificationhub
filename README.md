@@ -2,21 +2,13 @@
 
 > **Read-only archive of released versions of huseyinfiliz/notificationhub.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/notificationhub) or the [upstream repository](https://github.com/huseyinfiliz/notificationhub).
 
-**9** versions archived · Latest: [`2.0.0-beta.1`](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v2.0.0-beta.1) (stable: [`1.0`](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v1.0)) · License: `MIT` · Flarum: `^2.0.0-beta`
+**0** versions archived · Latest: [`2.1.0`](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v2.1.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `1.0` | 2026-05-18 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v1.0) |
-| `1.1` | 2026-06-08 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v1.1) |
-| `1.1.1` | 2026-06-11 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v1.1.1) |
-| `1.5` | 2026-06-12 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v1.5) |
-| `1.6` | 2026-07-02 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v1.6) |
-| `2.0.0-beta.1` | 2026-07-07 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v2.0.0-beta.1) |
-| `v0.1` | 2025-02-14 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v0.1) |
-| `v0.2` | 2025-02-14 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v0.2) |
-| `v0.3` | 2025-03-05 | `^1.2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-notificationhub/tree/archive/v0.3) |
+| — | — | — | — |
 
 Catalog entry: [packages/huseyinfiliz-notificationhub.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-notificationhub.json)
 
